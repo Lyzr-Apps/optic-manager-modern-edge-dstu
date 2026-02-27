@@ -1,0 +1,18 @@
+{
+  "agent_name": "Shop Assistant Agent",
+  "agent_id": "69a1c36164718f82ff22f376",
+  "description": "Conversational AI assistant for optical shop management. Helps staff look up customer records, check prescriptions, query appointment schedules, check inventory levels, summarize billing, and draft customer communication.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "category": "string",
+    "data_referenced": "string"
+  },
+  "example_response": {
+    "response": "The assistant's response to the staff query",
+    "category": "The category of the query: customer, appointment, inventory, billing, communication, general",
+    "data_referenced": "Summary of what data was referenced to answer the query"
+  }
+}

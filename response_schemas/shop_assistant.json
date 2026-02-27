@@ -1,0 +1,16 @@
+{
+  "agent_name": "Shop Assistant Agent",
+  "agent_id": "69a1c36164718f82ff22f376",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "response": {"type": "string", "description": "The assistant's response to the staff query"},
+      "category": {"type": "string", "description": "The category of the query: customer, appointment, inventory, billing, communication, general"},
+      "data_referenced": {"type": "string", "description": "Summary of what data was referenced to answer the query"}
+    },
+    "required": ["response", "category", "data_referenced"]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Staff Query", "nodeCategory": "input"},
+    {"id": "shop_assistant", "type": "Agent", "label": "Shop Assistant Agent", "nodeCategory": "agent"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "shop_assistant"}
+  ]
+}
